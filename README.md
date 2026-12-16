@@ -1,0 +1,2 @@
+# elektrotechnicke-znacky
+Elektrotechnické značky
