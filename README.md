@@ -10,7 +10,7 @@ Míra K. · Prosinec 2026 · Verze 1.0
 
 Tento přehled shromažďuje grafické značky používané v elektrotechnických schématech a výkresech. Je určen elektrotechnikům, montérům, studentům i všem, kdo potřebují elektrotechnickou dokumentaci číst nebo kreslit.
 
-Přehled vzniká postupně. **V současnosti obsahuje pouze Instalační značky a Spínací a ochranné prvky**, další oblasti budou doplňovány. Všechny značky uvedené v tomto přehledu jsou též dostupné na stránkách [www.cbajt.cz/znacky](https://www.cbajt.cz/avr), kde naleznete i jejich popis.
+Přehled vzniká postupně. **V současnosti obsahuje pouze instalační značky a spínací prvky**, další oblasti budou doplňovány. Všechny značky uvedené v tomto přehledu jsou též dostupné na stránkách [www.cbajt.cz/znacky](https://www.cbajt.cz/avr), kde naleznete i jejich popis.
 
 ## Přehled norem
 
